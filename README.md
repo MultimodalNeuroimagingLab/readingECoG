@@ -1,7 +1,7 @@
 # taskDemandsECoG
 
 This repository is to reproduce the analysis and results in the following manuscript
-<add final version here>
+Qadir Z, Huang H, Ozker M, Yoshor D, Beauchamp M.S, Kay K, Hermes D. Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex. J Neurophysiol doi: 10.1152/jn.90115.2026.
 
 Code developed by Zeeshan Qadir, Kendrick Kay, and Dora Hermes <br> 
 All scripts were tested on MacStudio M1 Ultra (macOS: Tahoe 26.6.2) and using Matlab 2025b
